@@ -1,9 +1,7 @@
 import { withAuthenticationRequired } from "react-oidc-context";
 
-export const authGuard = (
-  Component: React.ComponentType<never>
-): React.FC<never> => {
-  return withAuthenticationRequired(Component, {
+export const authGuard = (component: React.ComponentType<never>) => {
+  return withAuthenticationRequired(component, {
     OnRedirecting: () => <div>Redirecting to the login page...</div>,
     signinRedirectArgs: {
       redirect_uri: window.location.href,

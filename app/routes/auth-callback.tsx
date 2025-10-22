@@ -1,3 +1,5 @@
-export default function AuthCallback() {
+const AuthCallback = () => {
   return "redirecting...";
-}
+};
+
+export default AuthCallback;
